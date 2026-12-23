@@ -8,24 +8,24 @@ layout: default
 
 ## Crab, whole
 
-Dunk crabs into already-boiling water for 10-15 min. Experiment with the time. Overcooking can lead to an unappetizing ammonia smell.
+Don't let a lot of time pass between killing & cooking. An ammonia smell is a sign of spoilage. If buying dead crabs, ask to sniff them.
 
-Use the boiling time to melt butter & add garlic (keep it warm) and cut lemon wedges.
+Plunge crabs into already-boiling water and cook for 18 minutes after it returns to a boil.
 
-Douse crabs in cold water for 10 min before handling.
+Use the boiling time to melt garlic butter, cut lemon wedges, and prepare a cold-water bath for the crabs.
+
+Plunge crabs into cold water for 10 min before handling.
 
 Pull off belly flap.
 
 Pry shell off from rear.
 
-Scrape off yellow fat deposits & consider adding to garlic butter sauce.
-
-Scoop out guts, gills. There might be more fat in the middle.
+Scoop out guts and gills. Don't eat the yellow so-called "crab butter" (hepatopancreas) because domoic acid accumulates there more than anywhere else.
 
 Pull the two halves apart.
 
-Twist off arms.
+Twist off legs.
 
-Pre-break shells with a mallet above/at/below joints.
+Use a mallet to pre-break shells around joints.
 
 Eat with a nutcracker & seafood fork.
