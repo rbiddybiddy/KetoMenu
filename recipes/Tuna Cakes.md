@@ -10,13 +10,17 @@ layout: default
 
 - 2 eggs
 - ½ a small onion, chopped
-- chopped celery
+- chopped celery, about as much volume as the onion
 - 1 cup shredded Gouda or cheddar
 - 4 oz cream cheese
-- (2) 10-ounce cans of tuna, drained
+- 20 oz of canned tuna, drained
 
 Heat oven to 400º.
 
-Combine all ingredients, shape into 8 or so patties, and bake 10 min at 400º on a parchment-lined baking pan.
+Combine all ingredients and mix thoroughly.
 
-Flip & bake 5 more min until golden brown.
+Shape into 8 or so thin patties on a parchment-lined baking pan.
+
+Bake 20 min at 400º, then broil for about 2 minutes or until golden brown.
+
+Sprinkle with e.g. salt, paprika, black pepper, to taste.
